@@ -1,0 +1,436 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+:root {
+    --poppins: "Poppins", sans-serif;
+    --passion-one: "Passion one", sans-serif;
+    --verde-escuro: #0B5D2E;
+    --verde-claro: #4CAF50;
+    --amarelo-forte: #FFEB00;
+    --amarelo-alaranjado: #FFC107;
+    --laranja: #FF9800;
+    --laranja-red: #F4511E;
+    
+}
+header {
+    position: sticky;
+    z-index: 6;
+    background: white;
+    top: 0;
+}
+.navbar {
+    height: 12vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: inset 0 0 10px #D4D4D4;
+    overflow: clip;
+    
+    
+    img {
+        margin-left: 5px;
+        height: 70px;
+        width: 70px;
+    }
+    
+    button {
+        font-family: var(--poppins);
+        margin-right: 5px;
+        padding: 10px;
+        background: var(--verde-claro);
+        border-radius: 15px;
+        
+        a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+    }
+}
+.home {	 
+    overflow: hidden;
+    position: relative;
+    
+    .box-frases {
+		position: absolute;		
+		top: 10vh;
+		margin-left: 15px;
+    }
+    
+    .frase-titulo  {
+        text-align: left;
+        font-family: var(--passion-one);
+        font-style: oblique;
+        top: 55px;
+        font-weight: bolder;
+        font-size: clamp(45px, 7vw, 100px);
+        z-index: 2;
+        
+        #parte1 {
+            -webkit-text-stroke-width: 1px;
+            -webkit-text-stroke-color: var(--verde-escuro);
+            color: var(--verde-claro);
+            text-shadow: 0 0 8px #9A9BA3;
+            
+            
+        }
+        #parte2 {
+            -webkit-text-stroke-width: 1px;
+            -webkit-text-stroke-color: var(--laranja-red);
+            color: var(--laranja);
+        }
+    
+ }   
+    #img-inicio {
+        height: 390px;
+        background-size: cover;
+        
+    }
+    .frase-inicio {
+            font-family: var(--poppins);
+            color: white;
+            font-weight: 500;
+            text-shadow: 0 0 5px #B0B1B5;
+            margin-left: 8px;
+            font-size: 15px; 
+            z-index: 1;
+			font-size: clamp(16px, 2.5vw, 28px);
+            
+        }
+}
+.nossa-historia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 12px;
+    .tit {
+        position: relative;
+        text-align: center;
+        font-size: 25px;
+        padding: 2px;
+        margin: 10px;
+        color: var(--verde-escuro);
+        font-family: var(--poppins);
+        font-weight: bolder;
+        
+         .traco {
+             position: absolute;
+             bottom: 0;
+             left: 0;
+             width: 100%;
+             height: 4px;
+             border-radius: 5px;
+             background-color: var(--laranja-red);
+             
+             
+         }
+    }
+    p {
+        font-size: 0.8em;
+        color: white;
+        font-family: var(--poppins);
+        padding: 12px;
+        margin: 10px;
+        text-align: justify;
+        background-color: var(--verde-claro);
+        border-radius: 20px;
+
+    }
+    
+    #video-supernova {
+        width: 320px; 
+        height: 220px;
+        margin: 50px;
+    }
+}
+#what  {
+    position: fixed;
+    bottom: 8px;
+    right: 10px ;
+	width: fit-content;
+   
+    z-index: 20;
+    background: green;
+    border-radius: 40px;
+    box-shadow: inset 0 0 5px #E9E9EC;
+    
+    .fa-whatsapp { 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: auto;
+        color: white;
+        height: 100%;
+        font-size: 2.8em;
+         padding: 0.6rem;
+    
+    }
+}
+.fundadores {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    
+    .tit-fundadores {
+        position: relative;
+        text-align: center;
+        font-size: 25px;
+        padding: 2px;
+        margin: 10px;
+        color: var(--verde-escuro);
+        font-family: var(--poppins);
+        font-weight: bolder;
+        
+         .traco2 {
+             position: absolute;
+             bottom: 0;
+             left: 0;
+             width: 100%;
+             height: 4px;
+             border-radius: 5px;
+             background-color: var(--laranja-red);
+             
+         }
+    }
+    img {
+        display: block;
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        margin: 8px;
+        border: 4px solid var(--verde-claro);
+        padding: 5px;
+    
+        
+    }
+    .fundador-dono {
+            float: left;
+        }
+    .fundadora {
+            float: right;
+            
+        }
+    
+    .name {
+        display: block;
+        position: relative;
+        font-size: 22px;
+        padding: 2px;
+        margin: 10px;
+        color: var(--verde-escuro);
+        font-family: var(--poppins);
+        font-weight: bolder;
+        }
+        .elisa {
+            text-align: right;
+            padding-left: 12px;
+            font-size: 22px;
+        }
+        .marido {
+            text-align: left;
+             font-size: 22px;
+        }
+    
+    p {
+        font-family: var(--poppins);
+        margin: 18px;
+        text-align: justify;
+        font-size: 14px;
+        
+    }
+}
+.box-info {
+        font-family: var(--poppins);
+        margin: 40px 0px;
+        
+    
+    .box {
+        margin: 0 auto;
+        padding: 20px;
+        background: var(--verde-claro);
+        max-width: 320px;
+        border-radius: 40px;
+        box-shadow: 0px 0px 8px #B2B2B5;
+        }
+        
+        .box-inputs > input {
+			width: 100%;
+			border-radius: 8px;
+			padding: 5px;
+			
+			&:focus {
+				outline: none;
+			}
+        }
+        
+        .checkbox {
+            color: white;
+            text-align: justify;
+            font-size: 13px;
+            display: flex;
+            flex-direction: row;
+            gap: 5px;
+            margin: 12px;
+           
+            
+            #dados {
+             accent-color: var(--laranja-red);
+			 width: 16px; height: 16px;
+            }
+            
+        }
+        
+        h1 {
+        text-align: center;
+        font-size: 24px;
+        margin: 20px 0px;
+        color: orangered;
+        }
+        
+        
+        
+        p {
+            color: white;
+            font-weight: 600;
+            margin-top: 8px;
+            font-size: 13px;
+        }
+        
+        #button {
+            display: block;
+            margin: 10px auto;
+            padding: 12px 18px;
+            font-size: 15px;
+            background: orangered;
+            color: var(--amarelo-forte);
+            font-weight: 700;
+            border-radius: 15px;
+            
+            
+        }
+}
+footer {
+    position: relative;
+    height: 23vh;
+    background: var(--verde-claro);
+    border-radius: 25px 25px 0 0;
+    font-family: var(--poppins);
+    padding-botom: 0.8rem;
+    
+    .redes {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        background: var(--verde-claro);
+        }
+        
+    i {
+        font-size: 0.8em;
+        color: var(--amarelo-forte);
+        
+    }
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+        font-size: 30px;
+        width: 46px;
+        height: 46px;
+        text-decoration: none;
+        border: 2px solid var(--amarelo-forte);
+        border-radius: 50%;
+    
+    }
+    #tit-redes { 
+        color: var(--laranja-red);
+        text-align: center;
+        padding: 8px;
+        font-weight: 600;
+        padding: 10px;
+    }
+    #meu-nome {
+        position: absolute;
+        bottom: 0;
+        left: calc(50% - 60px);
+        color: hsla(235, 0%, 100%, 0.5);
+    }
+}
+
+@media screen and (min-width: 979px) {
+	.home > #img-inicio {
+        width: 100%;
+        height: 550px;
+        object-fit: cover;
+        object-position: center top;
+        
+    }
+   
+
+.nossa-historia { 
+	display: flex;
+
+	.frases {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    p { 
+        max-width: 45%;
+        font-size: 0.8em;
+
+    }
+    
+    #video-supernova {
+        width: 550px; 
+        height: 300px;
+        margin: 50px;
+        
+    }
+ }
+ 
+.fundadores   p {
+        width: 820px;
+        font-family: var(--poppins);
+        margin: 18px;
+        text-align: justify;
+        font-size: 14px;
+        
+    }
+
+
+	#what  {
+    position: fixed;
+    bottom: 8px;
+    right: 10px ;
+    height: 10vh;
+    width: 6vw;
+    z-index: 20;
+    background: green;
+    border-radius: 40px;
+    box-shadow: inset 0 0 5px #E9E9EC;
+    
+		.fa-whatsapp { 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: auto;
+        color: white;
+        height: 100%;
+        font-size: 2.8em;
+    
+			}
+		}
+
+}
+
